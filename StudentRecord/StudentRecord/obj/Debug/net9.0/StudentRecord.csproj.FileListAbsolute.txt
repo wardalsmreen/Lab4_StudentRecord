@@ -1,0 +1,14 @@
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\bin\Debug\net9.0\StudentRecord.exe
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\bin\Debug\net9.0\StudentRecord.deps.json
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\bin\Debug\net9.0\StudentRecord.runtimeconfig.json
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\bin\Debug\net9.0\StudentRecord.dll
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\bin\Debug\net9.0\StudentRecord.pdb
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.AssemblyInfoInputs.cache
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.AssemblyInfo.cs
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.csproj.CoreCompileInputs.cache
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.dll
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\refint\StudentRecord.dll
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.pdb
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\StudentRecord.genruntimeconfig.cache
+E:\Programming\C#\Applcations\StudentRecord\StudentRecord\obj\Debug\net9.0\ref\StudentRecord.dll
